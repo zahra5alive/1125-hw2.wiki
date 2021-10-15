@@ -4,9 +4,7 @@ Warehouse Chainrule
 ![image](https://user-images.githubusercontent.com/91696489/137426631-4517ed3a-d575-4c4f-b437-68ab3efa53ff.png)
 
 Root Rule Chain
-
-![image]https://user-images.githubusercontent.com/91696489/137437342-7657f78d-198c-4893-8932-ac87d980fc5a.png)
-
+https://user-images.githubusercontent.com/91696489/137437791-9654b6c0-f3da-41ea-8425-cda0d6f70a56.png
 
 Firebase Realtime Database
 

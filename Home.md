@@ -10,5 +10,4 @@ Root Rule Chain
 
 Firebase Realtime Database
 
-
-![image]https://user-images.githubusercontent.com/91696489/137437355-a9512a09-05ea-4da5-83b0-7b0a5cc1ac5d.png)
+<img width="946" alt="firebase" src="https://user-images.githubusercontent.com/91696489/137437817-40317973-fc1a-4ca9-b25e-a672a0775d22.png">
